@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#143f52" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='%23b3261e'/%3E%3C/svg%3E" />
+    <title>Inkbound</title>
+    <style>html,body,#game{background:#143f52;height:100%;margin:0}body{touch-action:none;-webkit-user-select:none;user-select:none;overflow:hidden}#game{position:fixed;inset:0}#game canvas{display:block}#bootline{color:#f7efe0;letter-spacing:.04em;pointer-events:none;z-index:2;place-items:center;font:22px "Source Sans 3",sans-serif;display:grid;position:fixed;inset:0}#rotate{z-index:8;text-align:center;color:#f7efe0;text-shadow:0 1px #140e0c;pointer-events:none;font:600 14px "Source Sans 3",sans-serif;display:none;position:fixed;top:10px;left:0;right:0}@media (orientation:portrait) and (max-width:900px){#rotate{display:block}}#chrome[hidden],#touch[hidden],#menu[hidden]{display:none!important}#btn-pause{top:max(12px, env(safe-area-inset-top));right:max(12px, env(safe-area-inset-right));z-index:6;color:#7c1a16;letter-spacing:.08em;background:#f7efe0;border:3px solid #140e0c;border-radius:10px;width:52px;height:44px;font:700 16px "Source Sans 3",sans-serif;position:fixed}#touch{z-index:5;pointer-events:none;position:fixed;inset:0}#stick{left:max(18px, env(safe-area-inset-left));bottom:max(18px, env(safe-area-inset-bottom));pointer-events:auto;touch-action:none;background:#f7efe047;border:3px solid #140e0c;border-radius:50%;width:128px;height:128px;position:absolute}#nub{background:#f7efe0;border:3px solid #140e0c;border-radius:50%;width:48px;height:48px;position:absolute;top:40px;left:40px}.cluster{right:max(14px, env(safe-area-inset-right));bottom:max(14px, env(safe-area-inset-bottom));pointer-events:none;grid-template-rows:58px 78px 58px;grid-template-columns:74px 86px 86px;gap:8px;display:grid;position:absolute}.cluster button{pointer-events:auto;touch-action:none;color:#7c1a16;background:#f7efe0;border:3px solid #140e0c;border-radius:50%;font:700 13px "Source Sans 3",sans-serif}#btn-up{grid-area:1/2}#btn-heal{grid-area:2/1}#btn-slash{color:#f7efe0;background:#140e0c;grid-area:2/2}#btn-jump{color:#f7efe0;background:#b3261e;grid-area:2/3;font-size:15px}#btn-down{grid-area:3/2}#menu{z-index:20;background:#140e0c75;place-items:center;padding:24px;display:grid;position:fixed;inset:0}#menu .card{color:#140e0c;background:#f3e2c4;border:4px solid #140e0c;border-radius:18px;width:min(560px,100%);max-height:min(640px,100%);padding:22px 22px 18px;overflow:auto;box-shadow:0 18px 40px #00000047}#menu h2{text-align:center;margin:0 0 8px;font-family:Pirata One,serif;font-size:36px;font-weight:400}#menu p.lead{text-align:center;margin:0 0 14px;font:18px "Source Sans 3",sans-serif}#menu .sliders{gap:10px;margin:8px 0 14px;display:grid}#menu label{grid-template-columns:72px 1fr 36px;align-items:center;gap:8px;font:600 16px "Source Sans 3",sans-serif;display:grid}#menu input[type=range]{accent-color:#b3261e;width:100%}#menu .controls{gap:8px;margin:6px 0 14px;display:grid}#menu .controls section{background:#fff8ee8c;border:2px solid #140e0c;border-radius:12px;padding:8px 12px}#menu h3{letter-spacing:.06em;text-transform:uppercase;color:#7c1a16;margin:0 0 4px;font:700 14px "Source Sans 3",sans-serif}#menu li{margin:0 0 2px;font:15px/1.45 "Source Sans 3",sans-serif}#menu ul{margin:0;padding-left:16px}#menu .actions{flex-wrap:wrap;justify-content:center;gap:8px;display:flex}#menu .actions button{color:#7c1a16;background:#f7efe0;border:3px solid #140e0c;border-radius:999px;min-width:132px;padding:10px 14px;font:700 16px "Source Sans 3",sans-serif}#menu .actions button.primary{color:#f7efe0;background:#b3261e}</style>
+    <script type="module" crossorigin src="./assets/index-CgL-xJuE.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B2wRD9bZ.css">
+  </head>
+  <body>
+    <div id="game"></div>
+    <div id="bootline">Inking the page…</div>
+    <div id="rotate">Turn the page sideways</div>
+    <div id="chrome" hidden>
+      <button id="btn-pause" type="button">II</button>
+    </div>
+    <div id="touch" hidden>
+      <div id="stick" aria-label="Move"><div id="nub"></div></div>
+      <div class="cluster">
+        <button id="btn-up" type="button">Up</button>
+        <button id="btn-heal" type="button">Heal</button>
+        <button id="btn-slash" type="button">Slash</button>
+        <button id="btn-jump" type="button">Jump</button>
+        <button id="btn-down" type="button">Down</button>
+      </div>
+    </div>
+    <div id="menu" hidden><div class="card" id="menu-card"></div></div>
+  </body>
+</html>
